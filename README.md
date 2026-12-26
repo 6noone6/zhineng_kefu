@@ -3,7 +3,7 @@
 [![CI](https://github.com/6noone6/zhineng_kefu/actions/workflows/ci.yml/badge.svg)](https://github.com/6noone6/zhineng_kefu/actions/workflows/ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688.svg)](https://fastapi.tiangolo.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC 1.0](https://img.shields.io/badge/License-MITNC--1.0-yellow.svg)](LICENSE)
 
 面向**跨境电商**场景的生产级智能客服系统：用 Kimi 做 Agent 编排与工具调用，用本地 **Qwen3.5-2B + LoRA**（或云端 Kimi）做知识库问答，提供 REST / WebSocket API、Web 聊天页与 React 管理后台。
 
@@ -377,4 +377,4 @@ ruff check src tests
 
 ## License
 
-MIT
+[MIT + No Claude (MITNC 1.0)](LICENSE)
